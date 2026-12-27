@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Museum of the Weird Web</title>
+<style>
+  :root { --ink:#12100e; --paper:#f4efe6; --muted:#6b6259; --line:#d8cfc0; --accent:#b8451f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 22px 96px; }
+  header h1 { font-size:34px; line-height:1.15; margin:0 0 10px; letter-spacing:-0.4px; }
+  header p { color:var(--muted); margin:0 0 8px; }
+  .rule { height:1px; background:var(--line); margin:36px 0; }
+  .exhibit { border:1px solid var(--line); background:#fffdf8; padding:26px 24px; border-radius:6px; }
+  .eyebrow { font-size:12px; letter-spacing:1.6px; text-transform:uppercase; color:var(--accent); margin:0 0 6px; }
+  .exhibit h2 { font-size:26px; margin:0 0 4px; letter-spacing:-0.3px; }
+  .addr { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:17px;
+          background:#f1ece2; border:1px solid var(--line); border-radius:4px; padding:2px 7px; }
+  dl { margin:18px 0 0; }
+  dt { font-size:12px; letter-spacing:1.2px; text-transform:uppercase; color:var(--muted); margin:16px 0 4px; }
+  dd { margin:0; }
+  ul { padding-left:20px; margin:6px 0 0; }
+  li { margin:4px 0; }
+  a { color:var(--accent); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:15px;
+         background:#f1ece2; padding:1px 5px; border-radius:3px; }
+  .checked { margin-top:22px; padding-top:14px; border-top:1px dashed var(--line); color:var(--muted); font-size:15px; }
+  footer { margin-top:40px; color:var(--muted); font-size:15px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>The Museum of the Weird Web</h1>
+    <p>One exhibit per episode. Every address here is linked, and every link was opened on the date printed on the exhibit.</p>
+    <p>Nothing in this museum is a reconstruction. If a page is shown, it is the page.</p>
+  </header>
+
+  <div class="rule"></div>
+
+  <article class="exhibit">
+    <p class="eyebrow">Exhibit 1</p>
+    <h2>Kozmo.com</h2>
+    <p><span class="addr">kozmo.com</span> &middot; dead since 2001</p>
+
+    <dl>
+      <dt>What it is</dt>
+      <dd>A Manhattan video-rental shop that turned itself into a one-hour delivery company for videos, snacks and magazines. It raised a fortune in 1999, could not make a delivery route pay, and closed in April 2001. The domain does not resolve today.</dd>
+
+      <dt>The mechanism it taught</dt>
+      <dd>The fourteen digits in a Wayback Machine address are the date and time of the capture. Change the number and you change the page. Same address, two dates, fourteen weeks apart, and the shop becomes its own closure notice.</dd>
+
+      <dt>Pages in this exhibit</dt>
+      <dd>
+        <ul>
+          <li><a href="https://web.archive.org/web/19981206135210/http://www.kozmo.com/">6 December 1998</a> &mdash; the video-rental store, before the delivery business. The earliest capture the archive holds for this address.</li>
+          <li><a href="https://web.archive.org/web/20010106112620/http://www.kozmo.com/">6 January 2001</a> &mdash; the delivery company, forms and buttons still in place.</li>
+          <li><a href="https://web.archive.org/web/20010418174636/http://www.kozmo.com/">18 April 2001</a> &mdash; &ldquo;Kozmo has closed operations.&rdquo;</li>
+          <li><a href="https://web.archive.org/web/20010202130700/http://pets.com/">pets.com, 2 February 2001</a> &mdash; the second dead shop in the episode: a PetsMart handover page, two months after the company went.</li>
+        </ul>
+      </dd>
+
+      <dt>The trap worth knowing</dt>
+      <dd>The date in the address tells you when the copy was taken, not what you will find. Ask kozmo.com for 1998 and you get a different company wearing the same name.</dd>
+
+      <dt>Watch it</dt>
+      <dd><a href="https://www.youtube.com/@WebWizardsofWeird">How to See a Deleted Website</a>, on The Web Wizards of Weird.</dd>
+    </dl>
+
+    <p class="checked">Last checked: 26 December 2026. kozmo.com does not resolve; pets.com redirects to petsmart.com; all four captures above render.</p>
+  </article>
+
+  <footer>
+    <p>The Museum of the Weird Web is a free, static page. It carries no tracking and no ads.</p>
+  </footer>
+</div>
+</body>
+</html>
