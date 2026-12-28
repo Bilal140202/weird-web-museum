@@ -144,6 +144,50 @@
     <p class="checked">Last checked: 28 December 2026. The address answers 200 and serves the 1992 document, md5 87cf701e7488a34c70371617ef947bd3. Its earliest capture, 1 December 1998, is a notice that the physical machine no longer exists. The 2012 captures are 302 redirects. The first capture serving the document again is 30 April 2013, and it carries the same md5; so does the W3C mirror filed 3 November 1992.</p>
   </article>
 
+  <div class="rule"></div>
+
+  <article class="exhibit">
+    <p class="eyebrow">Exhibit 4</p>
+    <h2>The FogCam, 1994</h2>
+    <p><span class="addr">fogcam.org</span> &middot; a camera that has been taking the same picture since 1994, and is still taking it</p>
+
+    <dl>
+      <dt>What it is</dt>
+      <dd>A webcam at San Francisco State University, put up in 1994 as a student project in the Department of Instructional Technologies and never switched off. Its own page calls it &ldquo;the oldest continuously operating webcam in the world&rdquo; and says it updates every twenty seconds. It is a single JPEG, 640 by 480, served from a fixed address.</dd>
+
+      <dt>The mechanism it taught</dt>
+      <dd>A picture that looks live is not evidence. Three things are: the frame changes, the server says when it changed, and the archive's copy of the same picture never changes at all. The page's claim about twenty seconds is a description of the machine; the file and its header are the machine answering. When the two disagree, the header is the one that was there.</dd>
+
+      <dt>Pages in this exhibit</dt>
+      <dd>
+        <ul>
+          <li><a href="https://www.fogcam.org/">the live page</a> &mdash; 200, titled &ldquo;FogCam - The World's Oldest Webcam&rdquo;, &ldquo;Live San Francisco views since 1994&rdquo;, &ldquo;Last updated: March 23, 2021&rdquo;.</li>
+          <li><a href="https://www.fogcam.org/fogcam2.jpg">the picture itself</a> &mdash; 640x480 JPEG, 60 to 64 KB, rewritten every one to two minutes.</li>
+          <li><a href="https://web.archive.org/web/20031006123802/http://www.fogcam.org/">6 October 2003</a> &mdash; the archive's earliest capture of the page, nine years into the camera's life.</li>
+          <li><a href="https://web.archive.org/web/20040405125206/http://www.fogcam.org/fogcam2.jpg">5 April 2004</a> &mdash; the archive's copy of the picture: one frame, frozen at the moment it was taken.</li>
+          <li><a href="https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot">the Trojan Room coffee pot</a> &mdash; the first webcam, Cambridge, 1991, retired in 2001.</li>
+        </ul>
+      </dd>
+
+      <dt>The measurement</dt>
+      <dd>Six fetches of the image, eighteen seconds apart, on 28 December 2026:
+        <ul>
+          <li>17:09:01 UTC &mdash; 61,584 bytes, md5 <code>f837ccd1</code></li>
+          <li>17:10:59 UTC &mdash; 64,207 bytes, md5 <code>978d7fdf</code>, unchanged across the next two fetches</li>
+          <li>17:12:03 UTC &mdash; 63,287 bytes, md5 <code>a3da52d0</code></li>
+        </ul>
+        The file is rewritten, and the server's <code>Last-Modified</code> moves with it. The page promises a new frame every twenty seconds; the file changed about every one to two minutes while it was measured.</dd>
+
+      <dt>The trap worth knowing</dt>
+      <dd>A dead camera and a live one are the same picture until you ask twice. The archive's copy of this image is a real frame from this camera, and it will never change again, no matter how many times you ask for it. That is what a stopped feed looks like: a photograph with a live address.</dd>
+
+      <dt>Watch it</dt>
+      <dd><a href="https://www.youtube.com/@WebWizardsofWeird">How to Tell If a Webcam Is Really Live</a>, on The Web Wizards of Weird.</dd>
+    </dl>
+
+    <p class="checked">Last checked: 28 December 2026. fogcam.org answers 200 and serves the page quoted above; the image is a 640x480 JPEG and its bytes changed between fetches at 17:09:01, 17:10:59 and 17:12:03 UTC. The archive's earliest capture of the page is 6 October 2003 and of the image 5 April 2004. The Trojan Room coffee pot ran from 1991 and was retired in 2001.</p>
+  </article>
+
   <footer>
     <p>The Museum of the Weird Web is a free, static page. It carries no tracking and no ads.</p>
   </footer>
