@@ -35,7 +35,7 @@
   <header>
     <h1>The Museum of the Weird Web</h1>
     <p>One exhibit per episode. Every address here is linked, and every link was opened on the date printed on the exhibit.</p>
-    <p>Nothing in this museum is a reconstruction. If a page is shown, it is the page.</p>
+    <p>Nothing here is a mock-up: every page shown is the page the address served on the date printed. Where a copy was put back, the exhibit says so, and shows the proof.</p>
   </header>
 
   <div class="rule"></div>
@@ -89,7 +89,7 @@
       <dt>Pages in this exhibit</dt>
       <dd>
         <ul>
-          <li><a href="https://www.spacejam.com/1996/">spacejam.com/1996/</a> &mdash; the 1996 site, live today, thirty years of film history later.</li>
+          <li><a href="https://www.spacejam.com/1996/">spacejam.com/1996/</a> &mdash; the 1996 site, live today, twenty-five years of film history later.</li>
           <li><a href="https://www.spacejam.com/">spacejam.com</a> &mdash; the root address today: the site for the 2021 film.</li>
           <li><a href="https://web.archive.org/web/19961227161755/http://spacejam.com/">27 December 1996</a> &mdash; the archive's earliest capture of spacejam.com, at the root, before any folder existed.</li>
           <li><a href="https://web.archive.org/web/20210402164400/https://www.spacejam.com/1996/">2 April 2021</a> &mdash; the first capture of the /1996/ folder. Same month the new film's site took the root.</li>
@@ -106,6 +106,42 @@
     </dl>
 
     <p class="checked">Last checked: 28 December 2026. spacejam.com and spacejam.com/1996/ both answer 200; the 1996 site is served from the folder with a 22 May 2024 file date. zombo.com answers 200 with a placeholder page. The 1999 zombo capture is a Flash file and no longer renders.</p>
+  </article>
+
+  <div class="rule"></div>
+
+  <article class="exhibit">
+    <p class="eyebrow">Exhibit 3</p>
+    <h2>The First Website, 1992</h2>
+    <p><span class="addr">info.cern.ch/hypertext/WWW/TheProject.html</span> &middot; the address that started the web, gone for years, back since 30 April 2013</p>
+
+    <dl>
+      <dt>What it is</dt>
+      <dd>The document Tim Berners-Lee's team at CERN wrote to describe the World Wide Web on the web itself: no stylesheet, no images, hand-written links, plain headings. It is the first address anyone could point at.</dd>
+
+      <dt>The mechanism it taught</dt>
+      <dd>An address that answers is not a document that survived. This one has been through four states: written in 1992, gone by 1998, a redirect by 2012, and serving the document again since 30 April 2013. The address is original. The document is a copy, kept somewhere else, put back on that date and untouched since. Both claims are provable, and the proof is a checksum.</dd>
+
+      <dt>Pages in this exhibit</dt>
+      <dd>
+        <ul>
+          <li><a href="http://info.cern.ch/hypertext/WWW/TheProject.html">the address today</a> &mdash; 200, the 1992 document, md5 <code>87cf701e7488a34c70371617ef947bd3</code>.</li>
+          <li><a href="https://web.archive.org/web/19981201210443/http://info.cern.ch/hypertext/www/TheProject.html">1 December 1998</a> &mdash; the archive's earliest capture of the address, and it is a notice saying the machine no longer exists.</li>
+          <li><a href="https://web.archive.org/web/20120107075352/http://info.cern.ch/hypertext/WWW/TheProject.html">7 January 2012</a> &mdash; the address answering with a redirect to the CERN host root, not with a page.</li>
+          <li><a href="https://web.archive.org/web/20130430143157/http://info.cern.ch/hypertext/WWW/TheProject.html">30 April 2013</a> &mdash; the first capture serving the document again, byte for byte the page you get today.</li>
+          <li><a href="https://www.w3.org/History/19921103-hypertext/hypertext/WWW/TheProject.html">the W3C mirror, filed 3 November 1992</a> &mdash; the copy the document came back from, same md5.</li>
+          <li><a href="https://first-website.web.cern.ch/archived/first-website/node/16.html">CERN's own account</a> &mdash; &ldquo;For many years, this URL has been dormant, inactive. It simply redirected to the web host root.&rdquo;</li>
+        </ul>
+      </dd>
+
+      <dt>The trap worth knowing</dt>
+      <dd>The page looks like 1992 and is not from 1992. The address is the original; the file behind it is a copy that came back from a mirror. One command separates those two claims, and the exhibit prints the result.</dd>
+
+      <dt>Watch it</dt>
+      <dd><a href="https://www.youtube.com/@WebWizardsofWeird">How to Tell If a Website Is Really the Original</a>, on The Web Wizards of Weird.</dd>
+    </dl>
+
+    <p class="checked">Last checked: 28 December 2026. The address answers 200 and serves the 1992 document, md5 87cf701e7488a34c70371617ef947bd3. Its earliest capture, 1 December 1998, is a notice that the physical machine no longer exists. The 2012 captures are 302 redirects. The first capture serving the document again is 30 April 2013, and it carries the same md5; so does the W3C mirror filed 3 November 1992.</p>
   </article>
 
   <footer>
