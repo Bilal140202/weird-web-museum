@@ -453,6 +453,46 @@
     <p class="checked">Last checked: 1 January 2027. berkshirehathaway.com answers 200 and serves 5,718 bytes carrying 18 &lt;font&gt; and one &lt;center&gt; tag, with &ldquo;Updated December 1, 2026&rdquo; and &ldquo;Copyright &copy; 1977-2026&rdquo;. The archive's earliest capture, 30 May 1997, is 1,128 bytes with 8 &lt;font&gt; and 4 &lt;center&gt; tags. Of 14 live sites asked the same day, 4 still ship &lt;font&gt; and 10 ship none.</p>
   </article>
 
+  <article>
+    <p class="eyebrow">Exhibit 7</p>
+    <h2>Three ways a site says no</h2>
+    <p><span class="addr">berkshirehathaway.com</span> &middot; cam.ac.uk &middot; w3.org &middot; the same address, answered differently to a different name</p>
+
+    <dl>
+      <dt>What it is</dt>
+      <dd>One address, asked for twice by the same machine, seconds apart. The only thing that changes is the User-Agent string - the name the client gives itself. Three of twelve sites answered differently, and none of the three was a real page both times.</dd>
+
+      <dt>The mechanism it taught</dt>
+      <dd>The name is a claim the client makes about itself and nothing verifies it. A site defending itself against bots can only judge by that claim, so it guesses - and it will sometimes guess wrong about a person. Three different ways of saying no: a bare <code>403 Forbidden</code>, a security company's &ldquo;Access Denied&rdquo; page, and a challenge that asks a browser to prove itself.</dd>
+
+      <dt>Pages in this exhibit</dt>
+      <dd>
+        <ul>
+          <li><a href="https://www.berkshirehathaway.com/">berkshirehathaway.com</a> &mdash; 5,718 bytes as Chrome 131; 6,445 bytes as Internet Explorer 6, which is a GoDaddy Website Firewall page reading &ldquo;Access Denied ... Bad bot access attempt&rdquo;.</li>
+          <li><a href="https://www.cam.ac.uk/">cam.ac.uk</a> &mdash; 124,864 bytes as Chrome; 424 bytes as IE6, a bare &ldquo;Error 403 Forbidden&rdquo; from the Varnish cache server.</li>
+          <li><a href="https://www.w3.org/">w3.org</a> &mdash; 5,070 bytes as Chrome, a &ldquo;Just a moment...&rdquo; challenge; 50,548 bytes as IE6, the real page. The old browser was let in and the new one was stopped.</li>
+        </ul>
+      </dd>
+
+      <dt>The measurement</dt>
+      <dd>Twelve live sites, asked twice each on 2 January 2027, once as Chrome 131 and once as Internet Explorer 6:
+        <ul>
+          <li>9 answered both names identically &mdash; spacejam.com/1996, dolekemp96.org, midwinter.com/lurk, fogcam.org, craigslist.org, wikipedia.org, bbc.co.uk, apple.com, nasa.gov</li>
+          <li>3 answered differently &mdash; berkshirehathaway.com, cam.ac.uk, w3.org</li>
+          <li>0 of those 3 served a real page both times</li>
+        </ul>
+        Counted in bytes of the served HTML with redirects followed; a challenge page and an access-denied page both count as an answer, which is the point.</dd>
+
+      <dt>The trap worth knowing</dt>
+      <dd>A page that looks wrong in your own tools may be the site answering a different question. Before believing a page is broken, ask what you told the site you were.</dd>
+
+      <dt>Watch it</dt>
+      <dd><a href="https://youtu.be/Tdiq1mQH660">How to Tell If a Site Is Turning You Away</a>, on The Web Wizards of Weird.</dd>
+    </dl>
+
+    <p class="checked">Last checked: 2 January 2027. Twelve sites asked twice with curl, redirects followed: nine identical, three different. berkshirehathaway.com returned 5,718 bytes to Chrome 131 and 6,445 to IE6 (a GoDaddy &ldquo;Access Denied&rdquo; page); cam.ac.uk 124,864 and 424 (a 403); w3.org 5,070 (a challenge) and 50,548 (the page).</p>
+  </article>
+
   <footer>
     <p>The Museum of the Weird Web is a free, static page. It carries no tracking and no ads.</p>
   </footer>
