@@ -493,6 +493,50 @@
     <p class="checked">Last checked: 2 January 2027. Twelve sites asked twice with curl, redirects followed: nine identical, three different. berkshirehathaway.com returned 5,718 bytes to Chrome 131 and 6,445 to IE6 (a GoDaddy &ldquo;Access Denied&rdquo; page); cam.ac.uk 124,864 and 424 (a 403); w3.org 5,070 (a challenge) and 50,548 (the page).</p>
   </article>
 
+
+  <article>
+    <p class="eyebrow">Exhibit 8</p>
+    <h2>SBI's home page, as the archive caught it</h2>
+    <p><span class="addr">home.sbi.bank.in</span> &middot; seven captures in one month, and one of them weighs almost nothing</p>
+
+    <dl>
+      <dt>What it is</dt>
+      <dd>On 7 and 8 December 2026, posts said the home page of the State Bank of India had been replaced by a page from a group calling itself Evil Markhors. On 8 December the bank called the claims false and misleading. What can be checked is narrower than either claim: the Internet Archive holds seven captures of that address from December 2026, and one of them serves a page that is not the bank's.</dd>
+
+      <dt>The mechanism it taught</dt>
+      <dd>The size in the index. Every capture that month is between 66,200 and 66,376 bytes. The capture at 19:37:53 UTC on 7 December is 3,841 bytes - seventeen times smaller - and the index tells you that before you open anything. Open it and the page is titled REDLINE: SSG COMMANDOS down both edges, STOP FUNDING TERRORISM along the foot, no bank branding, no navigation, none of the site it replaced. A page that has been swapped for another one does not weigh the same, and the index keeps the weight.</dd>
+
+      <dt>Pages in this exhibit</dt>
+      <dd>
+        <ul>
+          <li><a href="https://home.sbi.bank.in/">the address today</a> &mdash; redirects to <code>/personal-banking/home</code>, 280,733 bytes, the ordinary SBI home page.</li>
+          <li><a href="https://web.archive.org/web/20261207193753/https://home.sbi.bank.in/">7 December 2026, 19:37:53 UTC</a> &mdash; the capture, with the archive's toolbar: 3,841 bytes in the index, 9,294 bytes of HTML as served today.</li>
+          <li><a href="https://web.archive.org/web/20261207193753id_/https://home.sbi.bank.in/">the same capture without the toolbar</a> &mdash; the page on its own, titled REDLINE.</li>
+          <li><a href="https://web.archive.org/cdx/search/cdx?url=home.sbi.bank.in/&amp;fl=timestamp,statuscode,length&amp;from=20261201&amp;to=20261231&amp;collapse=digest">the index query itself</a> &mdash; the seven rows, one per capture, with the size of each.</li>
+          <li><a href="https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/">the bank's denial, as reported</a> &mdash; Medianama, 10 December 2026; also <a href="https://www.deccanherald.com/technology/did-pakistani-hackers-deface-sbi-website-no-says-the-public-sector-bank-4249451">Deccan Herald</a>.</li>
+        </ul>
+      </dd>
+
+      <dt>The measurement</dt>
+      <dd>Seven captures of home.sbi.bank.in in December 2026, read from the archive's own index on 2 January 2027:
+        <ul>
+          <li>7 December 19:37:53 &mdash; 3,841 bytes</li>
+          <li>9 December 15:59:06 &mdash; 66,376 bytes; 9 December 19:37:06 &mdash; 66,215 bytes</li>
+          <li>11 December 10:13:13 &mdash; 66,202 bytes; 16 December 11:09:42 &mdash; 66,201 bytes; 16 December 15:40:46 &mdash; 66,374 bytes; 23 December 09:30:45 &mdash; 66,200 bytes</li>
+          <li>66,376 / 3,841 = 17.3</li>
+        </ul>
+        Sizes are the <code>length</code> the archive records for each capture, not the bytes a browser downloads; the two are different numbers and both are printed here.</dd>
+
+      <dt>The trap worth knowing</dt>
+      <dd>A saved copy is evidence of a page, not of a breach. It shows what an address served at one minute; it says nothing about who put it there or what else they reached. The bank denies that anything was taken, and a 3,841-byte page is no evidence either way. Read the size, then read the claim.</dd>
+
+      <dt>Watch it</dt>
+      <dd><a href="https://www.youtube.com/@webwizardsofweird">Weird Web Finds</a>, on The Web Wizards of Weird.</dd>
+    </dl>
+
+    <p class="checked">Last checked: 2 January 2027. The archive's index lists seven captures of home.sbi.bank.in in December 2026, six of them 66,200-66,376 bytes and the one at 19:37:53 UTC on 7 December at 3,841 bytes; that capture opens as a page titled REDLINE reading SSG COMMANDOS and STOP FUNDING TERRORISM. https://home.sbi.bank.in/ redirects to /personal-banking/home and serves 280,733 bytes. The bank called the claims false and misleading on 8 December 2026, as reported by Medianama and Deccan Herald.</p>
+  </article>
+
   <footer>
     <p>The Museum of the Weird Web is a free, static page. It carries no tracking and no ads.</p>
   </footer>
